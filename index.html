@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Image Slider</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Discover The Carousel</h1>
+    <!-- Main slider container -->
+    <div class="slide-container">
+      <div
+        class="slider"
+        aria-roledescription="carousel"
+        aria-label="Image slider"
+      >
+        <button class="nav prev" aria-label="Previous image">❮</button>
+
+        <ul class="slides">
+          <img src="./images/b.webp" alt="" class="slide img" />
+          <img src="./images//cl_1.webp" alt="" class="slide img" />
+          <img src="./images//na_1.jpg" alt="" class="slide img" />
+          <img src="./images/ra.webp" alt="" class="slide img" />
+          <img src="./images/se_1.jpg" alt="" class="slide img" />
+        </ul>
+
+        <button class="nav next" aria-label="Next image">❯</button>
+
+        <!-- Dots / indicators -->
+        <div
+          class="indicators"
+          role="tablist"
+          aria-label="Slide indicators"
+        ></div>
+
+        <!-- Toggle autoplay -->
+        <button
+          id="autoplayToggle"
+          class="autoplay-toggle"
+          aria-pressed="false"
+        >
+          Play
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
